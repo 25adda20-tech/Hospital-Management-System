@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Login</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef5fa;
+            text-align: center;
+            padding-top: 70px;
+        }
+        .box {
+            background: white;
+            width: 320px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+        }
+        button {
+            background: #087e8b;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Hospital Login</h2>
+
+    <form action="LoginServlet" method="post">
+
+        <input type="text" name="username"
+               placeholder="Enter Username" required>
+
+        <input type="password" name="password"
+               placeholder="Enter Password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p>New user?
+       <a href="signup.html">Register Here</a>
+    </p>
+</div>
+
+</body>
+</html>
